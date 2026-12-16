@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-6">
-              <img src="/logo1.png" alt="iPyramidTech Logo" className="h-8" />
+              <img src="/logo1.png" alt="iPyramidTech Logo" className="h-8 invert" />
               <span className="font-bold text-xl tracking-tight">I-PYRAMIDTECH</span>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed max-w-xs">
