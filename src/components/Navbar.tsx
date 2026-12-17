@@ -66,7 +66,7 @@ export default function Navbar() {
             <img src="/logo1.webp" alt="iPyramidTech Logo" className="h-10" />
 
             <span
-              className="font-medium text-2xl tracking-widest text-brand-900"
+              className="font-mediumm text-sm text-2xl tracking-widest text-brand-900"
               style={{ fontFamily: 'Georgia, serif' }}
             >
               I-PYRAMIDTECH
